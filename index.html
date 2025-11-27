@@ -1,0 +1,49 @@
+<!--file thứ nhất đã xong-->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta charset="UTF-8">
+    <title>Cổng thông tin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<!--ô mục đăng nhập bao gồm toàn bộ phần đăng nhập-->
+<body>
+        <!-- Video background -->
+    <video autoplay muted loop id="video">
+        <source src="video/video.mp4" type="video/mp4">
+    </video>
+
+        <!--class bao trọn cả logo lẫn form-->
+    <div class="all">
+
+        <!--logo đại nam-->
+    <div class="logo-dainam">
+        <img src="logo/logo.webp" alt="logo-dainam">
+    </div>
+
+    <form>
+        <!--tiêu đề cổng ttin-->
+    <div class="login">
+        <h1>Chào mừng đến cổng thông tin Đại Nam</h1>
+    </div>
+
+        <!--mục nhập email-->
+    <div class="email">
+        <label for="email">Email sinh viên:</label><br>
+        <input type="email" id="email"><br>
+    </div>
+
+    <!--mục nhập pass, nút hiện mk-->
+    <div class="pass">
+        <label for="password">Mật Khẩu:</label><br>
+        <input type="password" id="password">
+    </div>
+    <!--nút đăng nhập-->
+    <div class="button" onclick="window.location.href='index2.html'">
+        <button type="button">Đăng Nhập</button>
+    </div>
+    </form>
+    </div>
+</body>
+</html>
